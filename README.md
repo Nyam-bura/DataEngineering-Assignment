@@ -44,7 +44,7 @@ Then I generated my sample data of choice from mockaroo and called it carsdata, 
 
     **rm** - Removes the file
 
-    **cp** - copies and leave a copy of the same file
+    **cp** - creates a duplicate copy of a file while leaving the original copy unchanged 
 
     **mv** - moves the file without leaving any copy behind.
 
